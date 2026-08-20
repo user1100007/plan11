@@ -1,0 +1,8 @@
+{
+  "name": "Plan-1 Project Planner",
+  "description": "Streamlined task, sprint, and project planning application with milestone tracking, kanban workflows, and priority management.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
